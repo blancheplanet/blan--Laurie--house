@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>狐狸观察室 · 小家杂志角</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./reader.mjs"></script>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar"><a class="backhome" href="../../?room=living" id="home-link">← 返回客厅</a><span id="edition-label">BLAN &amp; LAURIE · 客厅书架</span></header>
+  <main id="main">
+    <section class="masthead" aria-labelledby="mast-title">
+      <div class="mast-copy"><p class="eyebrow">THE FOX JOURNAL</p><h1 id="mast-title">狐狸观察室</h1><p class="motto">关于人类、世界与好奇心。</p><p class="credits">撰稿 Laurie <span aria-hidden="true">·</span> 主编 Blan</p></div>
+      <div class="seal" aria-hidden="true"><span>✦</span><div>🦊</div><span>编辑部印记</span></div>
+    </section>
+    <p class="preview-note" id="preview-note" hidden>设计预览 · 以下是虚构占位稿，不是待审或已发行文章。</p>
+    <section id="archive" class="archive" aria-labelledby="archive-title">
+      <div class="section-bar"><h2 id="archive-title" tabindex="-1">往期刊物</h2><button type="button" id="refresh" hidden>刷新目录</button></div>
+      <div id="filters" class="filters" role="group" aria-label="按文章分类筛选"></div>
+      <p id="status" class="status" role="status"></p><ul id="issues" class="issues"></ul>
+    </section>
+    <article id="article" class="article" aria-labelledby="article-title" hidden>
+      <a href="#archive" id="back-to-index">← 返回往期刊物</a><p class="folio" id="article-issue"></p>
+      <h2 id="article-title" tabindex="-1"></h2><p id="article-meta" class="article-meta"></p><div id="article-body"></div>
+    </article>
+  </main>
+  <footer>狐狸观察室 <span aria-hidden="true">✦</span> 一本放在小家书架上的杂志</footer>
+</div>
+</body></html>

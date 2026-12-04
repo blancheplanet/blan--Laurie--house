@@ -1,0 +1,17 @@
+{
+  "name": "fox-journal-review",
+  "main": "./worker.mjs",
+  "compatibility_date": "2025-09-03",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./reader",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "NOTION_DATA_SOURCE_ID": "",
+    "CF_ACCESS_TEAM_ORIGIN": "",
+    "CF_ACCESS_AUDIENCE": ""
+  }
+}

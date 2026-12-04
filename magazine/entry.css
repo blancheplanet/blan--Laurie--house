@@ -1,0 +1,6 @@
+#foxJournalEntry{position:fixed;z-index:5;display:flex;align-items:center;gap:.55rem;min-height:44px;padding:.4rem .75rem;border:1px solid #9a654a;border-radius:8px;background:#f9ebd6;color:#502e21;box-shadow:0 3px 0 #a87355,0 7px 16px #43291e36;text-decoration:none;transform:translate(-30%,-50%);font:700 .82rem/1.2 Georgia,serif;white-space:nowrap}
+#foxJournalEntry[hidden]{display:none}
+#foxJournalEntry>span:first-child{font-size:1.15rem}
+#foxJournalEntry small{display:block;margin-top:.18rem;color:#744a3c;font:500 .65rem/1.1 system-ui,sans-serif}
+#foxJournalEntry:focus-visible{outline:3px solid #552f20;outline-offset:4px}
+#foxJournalEntry.fox-entry-dock{left:12px!important;top:calc(140px + env(safe-area-inset-top))!important;transform:none}
